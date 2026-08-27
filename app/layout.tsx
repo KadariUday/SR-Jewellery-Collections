@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { StoreProvider } from '@/context/StoreContext';
 import { CartProvider } from '@/context/CartContext';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   title: 'SR Jewellery Collections | Royal Heritage & Fine Jewellery',
@@ -27,6 +28,7 @@ export default function RootLayout({
             {children}
           </CartProvider>
         </StoreProvider>
+        <Analytics />
       </body>
     </html>
   );
